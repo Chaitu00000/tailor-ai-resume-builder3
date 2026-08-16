@@ -10,7 +10,7 @@ module.exports = async function handler(req, res) {
     return;
   }
 
-  const apiKey = process.env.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;
+  const apiKey = process.env.NVIDIA_API_KEY;;
   if (!apiKey) {
     res.status(500).json({ error: 'Server is not configured with an API key. Set NVIDIA_API_KEY in your deployment settings.' });
     return;
